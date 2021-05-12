@@ -1,1 +1,0 @@
-Per Aspera Ad Astra
