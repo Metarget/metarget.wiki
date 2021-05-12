@@ -16,7 +16,9 @@ kubectl get pods -n metarget
 
 ### 为什么安装了Docker还不能部署`appv`？
 
-Metarget的初衷是为了更快地部署云原生基础设施层次的漏洞环境，后来拓展出了`appv`，以便部署多层次复杂场景。`appv`目前全部是以Kubernetes资源的YAML声明文件的形式存储，因此只能够在Kubernetes集群上部署，所以为了部署`appv`，需要先执行`cnv install`或者`gadget install`装一个Kubernetes集群（其实用Metarget也就是一行命令）。后期Metarget可能会考虑增加对Docker及docker-compose的支持，具体进度可关注[相关issue](https://github.com/brant-ruan/metarget/issues/10)，不过近期暂不会考虑去支持。
+Metarget的初衷是为了更快地部署云原生基础设施层次的漏洞环境，后来拓展出了`appv`，以便部署多层次复杂场景。`appv`目前全部是以Kubernetes资源的YAML声明文件的形式存储，因此只能够在Kubernetes集群上部署，所以为了部署`appv`，需要先执行`cnv install`或者`gadget install`装一个Kubernetes集群（其实用Metarget也就是一行命令）。
+
+后期Metarget可能会考虑增加对Docker及docker-compose的支持，具体进度可关注[相关issue](https://github.com/brant-ruan/metarget/issues/10)，不过近期暂不会考虑去支持。
 
 ### 为什么`appv install`成功了却无法访问服务？
 
