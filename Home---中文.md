@@ -1,8 +1,8 @@
 [中文](https://github.com/brant-ruan/metarget/wiki/Home---中文) | [English](https://github.com/brant-ruan/metarget/wiki)
 
-大家好，感谢使用Metarget，欢迎来到Metarget wiki！
+大家好，感谢使用Metarget，欢迎来到Metarget Wiki！
 
-__注：wiki正在建设中，目前还请移步[README.md](https://github.com/brant-ruan/metarget/blob/master/README-zh.md)。__
+__注：Wiki正在建设中，目前还请移步[README.md](https://github.com/brant-ruan/metarget/blob/master/README-zh.md)。__
 
 ## 指南
 
