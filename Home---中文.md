@@ -2,7 +2,7 @@
 
 大家好，感谢使用Metarget，欢迎来到Metarget wiki！
 
-++wiki正在建设中，目前还请移步README.md++
+__wiki正在建设中，目前还请移步README.md__
 
 ## 指南
 
