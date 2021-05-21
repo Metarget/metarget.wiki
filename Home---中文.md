@@ -2,7 +2,7 @@
 
 大家好，感谢使用Metarget，欢迎来到Metarget wiki！
 
-__wiki正在建设中，目前还请移步README.md__
+__注：wiki正在建设中，目前还请移步[README.md](https://github.com/brant-ruan/metarget/blob/master/README-zh.md)。__
 
 ## 指南
 
